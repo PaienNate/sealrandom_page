@@ -1,0 +1,14 @@
+{
+  "kind": "lcg-state-prediction-v1",
+  "word_bits": 32,
+  "modulus": "4294967296",
+  "multiplier": 1664525,
+  "increment": 1013904223,
+  "outputs": [
+    4064599245,
+    2314000328,
+    2918684807,
+    2650176570
+  ],
+  "expected_next": 2568773201
+}
